@@ -1,0 +1,255 @@
+{
+  "context": "",
+  "dictionary": [
+    {
+      "balti": "Khiri",
+      "english": "Your"
+    },
+    {
+      "balti": "mintakpo",
+      "english": "name"
+    },
+    {
+      "balti": "chiin",
+      "english": "what is"
+    },
+    {
+      "balti": "attay",
+      "english": "father's"
+    },
+    {
+      "balti": "yang",
+      "english": "you"
+    },
+    {
+      "balti": "na",
+      "english": "I"
+    },
+    {
+      "balti": "Zgo",
+      "english": "Door"
+    },
+    {
+      "balti": "amma",
+      "english": "Mom"
+    },
+    {
+      "balti": "chi ben ut",
+      "english": "What are you doing"
+    },
+    {
+      "balti": "yang gar na inn",
+      "english": "where are you from"
+    },
+    {
+      "balti": "Lam",
+      "english": "way"
+    },
+    {
+      "balti": "na goen yod",
+      "english": "i'm going to"
+    },
+    {
+      "balti": "Sniyarma",
+      "english": "Chill"
+    },
+    {
+      "balti": "X(th)ong",
+      "english": "Onion"
+    },
+    {
+      "balti": "Kushu",
+      "english": "Apple"
+    },
+    {
+      "balti": "Spang",
+      "english": "Grass"
+    },
+    {
+      "balti": "Chofiyar",
+      "english": "Waterfall"
+    },
+    {
+      "balti": "Rgiang",
+      "english": "Wall"
+    },
+    {
+      "balti": "Bazaar",
+      "english": "Market"
+    },
+    {
+      "balti": "Na yang la ishin rgen",
+      "english": "I love you"
+    },
+    {
+      "balti": "Ni stroqpo",
+      "english": "My dear"
+    },
+    {
+      "balti": "Marfo",
+      "english": "Red"
+    },
+    {
+      "balti": "Karfo",
+      "english": "White"
+    },
+    {
+      "balti": "Naqpo",
+      "english": "Black"
+    },
+    {
+      "balti": "Phlaghan",
+      "english": "Spoon"
+    },
+    {
+      "balti": "Maar",
+      "english": "Oil"
+    },
+    {
+      "balti": "Barban",
+      "english": "Window"
+    },
+    {
+      "balti": "Khchen",
+      "english": "Cheetah"
+    },
+    {
+      "balti": "Roa",
+      "english": "Rock"
+    },
+    {
+      "balti": "nam",
+      "english": "Sky"
+    },
+    {
+      "balti": "Nongo",
+      "english": "Sister"
+    },
+    {
+      "balti": "Stremo",
+      "english": "Sister"
+    },
+    {
+      "balti": "Natang",
+      "english": "Us"
+    },
+    {
+      "balti": "Nayi",
+      "english": "Our"
+    },
+    {
+      "balti": "Nayang",
+      "english": "We"
+    },
+    {
+      "balti": "Atta",
+      "english": "Father"
+    },
+    {
+      "balti": "gasha",
+      "english": "beautiful"
+    },
+    {
+      "balti": "yul",
+      "english": "village"
+    },
+    {
+      "balti": "Khyng ga shayod",
+      "english": "You are beautiful"
+    },
+    {
+      "balti": "lay",
+      "english": "Hello"
+    },
+    {
+      "balti": "Shoqsi",
+      "english": "welcome"
+    },
+    {
+      "balti": "khi",
+      "english": "dog"
+    },
+    {
+      "balti": "wa",
+      "english": "fox"
+    },
+    {
+      "balti": "mar-po",
+      "english": "red"
+    },
+    {
+      "balti": "chik",
+      "english": "One"
+    },
+    {
+      "balti": "nis",
+      "english": "two"
+    },
+    {
+      "balti": "khsum",
+      "english": "three"
+    },
+    {
+      "balti": "bji",
+      "english": "four"
+    },
+    {
+      "balti": " gha",
+      "english": "Five"
+    },
+    {
+      "balti": "truk",
+      "english": "six"
+    },
+    {
+      "balti": "bdun",
+      "english": "seven"
+    },
+    {
+      "balti": "bgyat",
+      "english": "eight"
+    },
+    {
+      "balti": "rgu",
+      "english": "nine"
+    },
+    {
+      "balti": "fchu",
+      "english": "ten"
+    },
+    {
+      "balti": "shokh ju",
+      "english": "Come in"
+    },
+    {
+      "balti": "seikha shokh",
+      "english": "Sit down"
+    },
+    {
+      "balti": "yang gar na oneng yod pin?",
+      "english": "Where do you come from?"
+    },
+    {
+      "balti": "yang gar dogpin?",
+      "english": "Where do you live?"
+    },
+    {
+      "balti": "na Skardu dokpi in",
+      "english": "I live in Skardu"
+    },
+    {
+      "balti": "Bakhshish",
+      "english": "Thank you"
+    },
+    {
+      "balti": "carfo shok shok ",
+      "english": "white page"
+    },
+    {
+      "balti": "na class yot ",
+      "english": "i am in class"
+    }
+  ],
+  "forbiddenWords": [],
+  "tone": "Casual"
+}
